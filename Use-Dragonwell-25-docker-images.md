@@ -27,7 +27,7 @@ https://github.com/dragonwell-releng/dragonwell-containers
 # Pull the image
 For example(if the current latest version is 25.0.0.0.1+36:
 ```
-# 17.0.4.0.4.8-extended-ga-anolis
+# 25.0.0.0.1.36-standard-ga-anolis
 docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:25
 docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:25-anolis
 docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:25-standard-ga-anolis
