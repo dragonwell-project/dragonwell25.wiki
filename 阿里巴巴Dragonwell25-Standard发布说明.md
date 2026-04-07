@@ -1,4 +1,4 @@
-**注意:** 由于受此bug[G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811)影响,25.0.2.0.2和25.0.0.0.1版本在使用G1 GC时,可能会出现未知的数据损坏问题,其它GC不受影响。25.0.3.0.3(预计2026年5月发布)版本修复此问题。
+**注意:** 由于[G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811)影响,25.0.2.0.2和25.0.0.0.1版本在使用G1 GC时,可能会出现未知的数据损坏问题,其它GC不受影响。25.0.3.0.3(预计2026年5月发布)版本修复此问题。
 
 # 25.0.2.0.2+10
 ```
