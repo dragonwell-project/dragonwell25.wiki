@@ -15,6 +15,3 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-25.0.3.0.3+9-GA (
 |[Misc] Update version                                                                                |[Issue#2]( https://github.com/dragonwell-project/dragonwell25/issues/2)  |
 |[Runtime] Backport 8369238: Allow virtual thread preemption on some common class initialization paths|[Issue#15]( https://github.com/dragonwell-project/dragonwell25/issues/15)|
 |[Misc] fix default version date consistent with upstream                                             |[Issue#11]( https://github.com/dragonwell-project/dragonwell25/issues/11)|
-
-
-N/A
