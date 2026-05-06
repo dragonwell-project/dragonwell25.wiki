@@ -11,7 +11,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-25.0.3.0.3+9-GA (
 |[Misc] Update version|[Issue#2]( https://github.com/dragonwell-project/dragonwell25/issues/2)|
 
 
-**Note**: Due to the issue [G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811), versions 25.0.2.0.2 and 25.0.0.0.1 may experience unpredictable data corruption when using the G1 GC. Other garbage collectors are unaffected. This issue will fixed in version 25.0.3.0.3 (expected to be released in May 2026).
+**Note**: 
 
 # 25.0.2.0.2+10(Not recommended)
 ```
@@ -20,6 +20,9 @@ OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-25.0.2.0.2+10-
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-25.0.2.0.2+10-GA (build 25.0.2.0.2, mixed mode, sharing)
 
 ```
+## Note
+Due to the issue [G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811), versions 25.0.2.0.2 and 25.0.0.0.1 may experience unpredictable data corruption when using the G1 GC.
+
 ## Commit logs
 |       summary       |                                  cr                                   |
 |---------------------|-----------------------------------------------------------------------|
@@ -33,6 +36,9 @@ OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-25.0.0.0.1+36-
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-25.0.0.0.1+36-GA (build 25.0.0.0.1, mixed mode, sharing)
 
 ```
+## Note
+Due to the issue [G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811), versions 25.0.2.0.2 and 25.0.0.0.1 may experience unpredictable data corruption when using the G1 GC.
+
 ## Commit logs
 |         summary         |                                  cr                                   |
 |-------------------------|-----------------------------------------------------------------------|
