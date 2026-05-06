@@ -10,9 +10,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-25.0.3.0.3+9-GA (
 |---------------------|-----------------------------------------------------------------------|
 |[Misc] Update version|[Issue#2]( https://github.com/dragonwell-project/dragonwell25/issues/2)|
 
-
-**注意:** 由于[G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811)影响,25.0.2.0.2和25.0.0.0.1版本在使用G1 GC时,可能会出现未知的数据损坏问题,其它GC不受影响。25.0.3.0.3(预计2026年5月发布)版本修复此问题。
-
 # 25.0.2.0.2+10(不推荐)
 ```
 openjdk version "25.0.2.0.2" 2026-01-20
@@ -20,6 +17,8 @@ OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-25.0.2.0.2+10-
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-25.0.2.0.2+10-GA (build 25.0.2.0.2, mixed mode, sharing)
 
 ```
+##注意
+由于[G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811)影响,25.0.2.0.2和25.0.0.0.1版本在使用G1 GC时,可能会出现未知的数据损坏问题。建议使用25.0.3.0.3及以后版本。
 ## 提交记录
 |       summary       |                                  cr                                   |
 |---------------------|-----------------------------------------------------------------------|
@@ -30,7 +29,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-25.0.2.0.2+10-GA 
 openjdk version "25.0.0.0.1" 2025-09-24
 OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-25.0.0.0.1+36-GA (build 25.0.0.0.1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-25.0.0.0.1+36-GA (build 25.0.0.0.1, mixed mode, sharing)
-
+##注意
+由于[G1: Optional Evacuations may evacuate pinned objects](https://bugs.openjdk.org/browse/JDK-8377811)影响,25.0.2.0.2和25.0.0.0.1版本在使用G1 GC时,可能会出现未知的数据损坏问题。建议使用25.0.3.0.3及以后版本。
 ```
 ## 提交记录
 |         summary         |                                  cr                                   |
