@@ -10,9 +10,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-25.0.3.0.3+9-GA (
 |---------------------|-----------------------------------------------------------------------|
 |[Misc] Update version|[Issue#2]( https://github.com/dragonwell-project/dragonwell25/issues/2)|
 
-
-**Note**: 
-
 # 25.0.2.0.2+10(Not recommended)
 ```
 openjdk version "25.0.2.0.2" 2026-01-20
