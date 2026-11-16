@@ -1,3 +1,17 @@
+# 25.0.5.0.5+8
+```
+openjdk version "25.0.5.0.5" 2026-10-24
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-25.0.5.0.5+8-GA (build 25.0.5.0.5)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-25.0.5.0.5+8-GA (build 25.0.5.0.5, mixed mode, sharing)
+
+```
+## Feature
+## Commit logs
+|       summary       |                                  cr                                   |
+|---------------------|-----------------------------------------------------------------------|
+|[Misc] Update version|[Issue#2]( https://github.com/dragonwell-project/dragonwell25/issues/2)|
+
+
 # 25.0.4.0.4+7
 ```
 openjdk version "25.0.4.0.4" 2026-07-21
