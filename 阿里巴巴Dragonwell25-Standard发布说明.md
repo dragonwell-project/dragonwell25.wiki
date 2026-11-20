@@ -1,4 +1,4 @@
-# 25.1.5.1.6+2
+# 25.0.5.1.6+2
 ```
 openjdk version "25.0.5.1.6" 2026-11-17
 OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-25.0.5.1.6+2-GA (build 25.0.5.1.6)
