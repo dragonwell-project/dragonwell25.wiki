@@ -4,6 +4,8 @@ Welcome to the Alibaba Dragonwell25 wiki!
 
 Alibaba Dragonwell25 Documentation:
 - [Alibaba Dragonwell25 Standard Release Notes](https://github.com/dragonwell-project/dragonwell25/wiki/Alibaba-Dragonwell-25-Standard-Edition-Release-Notes)
+- [Alibaba Dragonwell25 Extended Release Notes](https://github.com/dragonwell-project/dragonwell25/wiki/Alibaba-Dragonwell-25-Extended-Edition-Release-Notes)
+
 
 Developer Guide
 - [阿里巴巴Dragonwell25 Standard发布说明](https://github.com/dragonwell-project/dragonwell25/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell25-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)
