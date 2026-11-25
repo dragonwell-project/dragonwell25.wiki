@@ -25,12 +25,13 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-25.0.5.0.5+8-GA (
 ## Feature
 ### RISC-V
 #### Upstream Improvements and Fixes
-Backports from upstream more than 120 RISC-V improvements and fixes. 
-- CPU feature detection is improved: more extensions are detected via hwprobe, Zfa, Zcb, Zvbb, Zvbc, Zvkn/Zvkg, Zicbop and Zabha are enabled automatically
-- Xuantie CPUs are now detected and supported. 
-- Zalasr, Ztso and Zawrs reduce memory barrier overhead and improve concurrency performance
-- C2 generates better code for CMove, integer arithmetic and compressed oop encode/decode, and RVV vectorization now covers more operations. - There are new intrinsics for AES, GHASH/GCM, CRC32C and ChaCha20, and Float16 conversions are now supported. 
-- A number of correctness bugs are also fixed, including CRC32/Adler32 results that were not sign-extended, an out-of-bounds read, and C1/C2 compiler crashes. RISC-V cross-build and native testing CI has also been added.
+Over 120 RISC-V improvements and fixes have been backported from upstream, including:
+- Enhanced CPU feature detection through hwprobe to recognize more extensions and automatically enable Zfa, Zcb, Zvbb, Zvbc, Zvkn/Zvkg, Zicbop, and Zabha
+- Added detection and support for Xuantie CPUs
+- Streamlined memory barriers using Zalasr, Ztso, and Zawrs to reduce concurrency overhead
+- Optimized C2 code generation for CMove, integer arithmetic, and compressed pointer encoding and decoding, and expanded RVV vectorization support
+- Added intrinsics for AES, GHASH/GCM, CRC32C, and ChaCha20, along with support for Float16 conversions
+- Fixed correctness issues, including missing sign extension of CRC32/Adler32 results, out-of-bounds reads, and C1/C2 compiler crashes
 ## Commit logs
 |                                                                       summary                                                                       |                                   cr                                    |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
