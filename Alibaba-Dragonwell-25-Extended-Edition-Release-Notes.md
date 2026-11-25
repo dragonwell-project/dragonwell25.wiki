@@ -23,6 +23,13 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-25.0.5.0.5+8-GA (
 
 ```
 ## Feature
+### Upstream Improvements and Fixes
+Backports from upstream more than 120 RISC-V improvements and fixes. 
+- CPU feature detection is improved: more extensions are detected via hwprobe, Zfa, Zcb, Zvbb, Zvbc, Zvkn/Zvkg, Zicbop and Zabha are enabled automatically
+- Xuantie CPUs are now detected and supported. 
+- Zalasr, Ztso and Zawrs reduce memory barrier overhead and improve concurrency performance
+- C2 generates better code for CMove, integer arithmetic and compressed oop encode/decode, and RVV vectorization now covers more operations. - There are new intrinsics for AES, GHASH/GCM, CRC32C and ChaCha20, and Float16 conversions are now supported. 
+- A number of correctness bugs are also fixed, including CRC32/Adler32 results that were not sign-extended, an out-of-bounds read, and C1/C2 compiler crashes. RISC-V cross-build and native testing CI has also been added.
 ## Commit logs
 |                                                                       summary                                                                       |                                   cr                                    |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
